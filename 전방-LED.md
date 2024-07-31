@@ -60,7 +60,7 @@ hamster.rgbs(255,255,0)
 
 햄스터-S의 양쪽 LED 색상을 각각 설정합니다.
 
-매개변수 `red`, `green`, `blue`를 사용하여 RGB값으로 색상을 지정할 수 있습니다.
+매개변수 `left_rgb`, `right_rgb` 각각 `red`, `green`, `blue`를 사용하여 RGB값으로 색상을 지정할 수 있습니다.
 
 ### 파라미터
 
@@ -254,7 +254,7 @@ from roboid import *
 hamster = HamsterS()
 
 hamster.leds("yellow", "blue")
-# 왼쪽 LED를 노랑색, 오른쪽 LED를 파랑색으로 설정합니다.
+# 왼쪽 LED를 노란색, 오른쪽 LED를 파란색으로 설정합니다.
 ```
 
 ---
